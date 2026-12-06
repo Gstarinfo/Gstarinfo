@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MTZ Installer Pro</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.25rem;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+    }
+    h1 { margin-top: 0; font-size: 1.9rem; }
+    h2 { margin-top: 1.75rem; font-size: 1.25rem; }
+    p, li { color: var(--muted); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+      background: rgba(148, 163, 184, 0.15);
+      color: var(--text);
+    }
+    a { color: var(--accent); }
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .nav { margin-bottom: 1rem; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="nav"><a href="index.html">&larr; Back to Legal Hub</a></div>
+    <article class="card">
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        <strong>App:</strong> MTZ Installer Pro (<code>com.guffyapps.mtzinstallerpro</code>)<br />
+        <strong>Developer:</strong> Guffy Apps<br />
+        <strong>Published By:</strong> aby.dev<br />
+        <strong>Effective Date:</strong> December 6, 2026
+      </div>
+
+      <p>
+        Guffy Apps (published by aby.dev) built <strong>MTZ Installer Pro</strong> as a utility for previewing, organizing, and applying
+        <code>.mtz</code> theme packages on Xiaomi HyperOS and MIUI devices. Your privacy is fundamental to the
+        design of this application.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <p>
+        <strong>We do not collect, store, transmit, or sell any personal data.</strong>
+      </p>
+      <ul>
+        <li>MTZ Installer Pro does <strong>not</strong> request the <code>INTERNET</code> permission.</li>
+        <li>MTZ Installer Pro does <strong>not</strong> include advertising SDKs, analytics trackers, telemetry, or crash-reporting beacons.</li>
+        <li>No user accounts, sign-ins, or personal identifiers are required or collected.</li>
+      </ul>
+
+      <h2>2. Local On-Device Processing</h2>
+      <p>
+        All operations performed by MTZ Installer Pro happen strictly on your device:
+      </p>
+      <ul>
+        <li><strong>Theme Files (<code>.mtz</code>):</strong> When you select a theme file via the Android system file picker, it is temporarily staged and inspected inside the app's private storage so you can preview its contents or launch Xiaomi Theme Manager.</li>
+        <li><strong>App Preferences:</strong> Your UI preferences and local theme metadata cache are stored locally using Android <code>SharedPreferences</code>. You can clear this data at any time from Android Settings or by uninstalling the app.</li>
+      </ul>
+
+      <h2>3. Permissions &amp; Package Visibility</h2>
+      <ul>
+        <li>
+          <strong>Package Visibility (<code>&lt;queries&gt;</code>):</strong> The app checks whether Xiaomi Theme Manager
+          (<code>com.android.thememanager</code>) or optional user-installed companion extensions are present on your device
+          so it can enable compatible workflows. It does not scan or collect your list of installed apps.
+        </li>
+        <li>
+          <strong>Uninstall Request (<code>REQUEST_DELETE_PACKAGES</code>):</strong> Used solely when you explicitly tap
+          to uninstall an optional companion plugin from within the app's Plugin Manager. Android always displays a system
+          confirmation prompt before any package is removed.
+        </li>
+      </ul>
+
+      <h2>4. Third-Party Services &amp; Links</h2>
+      <p>
+        MTZ Installer Pro does not integrate third-party data processors. If you choose to launch Xiaomi Theme Manager
+        or follow external links (such as our GitHub repository), those external apps or websites are governed by their
+        own privacy policies.
+      </p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        Because MTZ Installer Pro does not collect any personal information from anyone, it does not knowingly collect
+        personal information from children under the age of 13 (or the applicable age in your jurisdiction).
+      </p>
+
+      <h2>6. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any updates will be posted on this page with a revised
+        effective date.
+      </p>
+
+      <h2>7. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy or MTZ Installer Pro, please contact us via our GitHub
+        repository at <a href="https://github.com/Gstarinfo/MTZ-Tools/issues">github.com/Gstarinfo/MTZ-Tools/issues</a>
+        or by email at <a href="mailto:support@mobilover.in">support@mobilover.in</a>.
+      </p>
+    </article>
+  </main>
+</body>
+</html>
