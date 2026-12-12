@@ -1,21 +1,21 @@
 {
   "versionCode": 6,
   "versionName": "0.11",
-  "apkUrl": "https://github.com/Gstarinfo/MTZ-Tools/releases/latest",
+  "apkUrl": "https://github.com/Gstarinfo/Gstarinfo/releases/tag/mtz-plugins-v1.0",
   "force": false,
   "changelog": "- MTZ Installer v0.11 (API 36)\n- In-app Settings, Legal pages & Open Source Licenses\n- Share Bug Report support",
   "bridge": {
     "versionCode": 1,
     "versionName": "1.0.0",
-    "apkUrl": "https://github.com/Gstarinfo/MTZ-Tools/releases/latest",
+    "apkUrl": "https://github.com/Gstarinfo/Gstarinfo/releases/download/mtz-plugins-v1.0/bridge-release.apk",
     "force": false,
-    "changelog": "- Searchable installed-app allowlist selector\n- Distinct Bridge plugin icon\n- GitHub update.json update checker"
+    "changelog": "- Searchable installed-app allowlist selector\n- Distinct Bridge plugin icon\n- Public Gstarinfo/Gstarinfo update.json & APK download support"
   },
   "backupPlugin": {
     "versionCode": 2,
     "versionName": "1.1.0",
-    "apkUrl": "https://github.com/Gstarinfo/MTZ-Tools/releases/latest",
+    "apkUrl": "https://github.com/Gstarinfo/Gstarinfo/releases/download/mtz-plugins-v1.0/backup-plugin-release.apk",
     "force": false,
-    "changelog": "- Distinct Backup plugin icon\n- GitHub update.json update checker"
+    "changelog": "- Distinct Backup plugin icon\n- Public Gstarinfo/Gstarinfo update.json & APK download support"
   }
 }
