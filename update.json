@@ -1,15 +1,15 @@
 {
-  "versionCode": 6,
-  "versionName": "0.11",
+  "versionCode": 7,
+  "versionName": "0.12",
   "apkUrl": "https://github.com/Gstarinfo/Gstarinfo/releases/tag/mtz-plugins-v1.0",
   "force": false,
   "changelog": "- MTZ Installer v0.11 (API 36)\n- In-app Settings, Legal pages & Open Source Licenses\n- Share Bug Report support",
   "bridge": {
-    "versionCode": 1,
-    "versionName": "1.0.0",
-    "apkUrl": "https://github.com/Gstarinfo/mtz-bridge-plugin/releases/download/v1.0.0/bridge-release.apk",
+    "versionCode": 2,
+    "versionName": "1.01",
+    "apkUrl": "https://github.com/Gstarinfo/MTZ-Bridge-Plugin/releases/download/v1.01/bridge-release.apk",
     "force": false,
-    "changelog": "- Bridge Plugin v1.0.0 (hidden launcher icon, opens from MTZ Installer)\n- Hosted .abyx / .zip extensions & searchable allowlist"
+    "changelog": "- Fixed Error 413 on (Apply me) theme by bundling pre-signed applier assets\n- Hidden launcher icon (accessed from MTZ Installer)"
   },
   "backupPlugin": {
     "versionCode": 2,
