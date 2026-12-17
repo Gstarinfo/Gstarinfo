@@ -5,11 +5,11 @@
   "force": false,
   "changelog": "- MTZ Installer v0.11 (API 36)\n- In-app Settings, Legal pages & Open Source Licenses\n- Share Bug Report support",
   "bridge": {
-    "versionCode": 5,
-    "versionName": "1.04",
-    "apkUrl": "https://github.com/Gstarinfo/MTZ-Bridge-Plugin/releases/download/v1.04/bridge-release.apk",
+    "versionCode": 6,
+    "versionName": "1.05",
+    "apkUrl": "https://github.com/Gstarinfo/MTZ-Bridge-Plugin/releases/download/v1.05/bridge-release.apk",
     "force": false,
-    "changelog": "- Pinned Play App Signing certificate for zero-tap MTZ Installer trust\n- Deep R8 code obfuscation & Error 413 fix"
+    "changelog": "- Automatic trust for all registered MTZ Installer Play Store keys (no dialog prompt)\n- Removed certificate details from UI dialogs"
   },
   "backupPlugin": {
     "versionCode": 2,
