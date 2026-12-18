@@ -1,11 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "2.1.12",
+  "versionCode": 8,
+  "versionName": "2.1.14",
   "apkUrl": "https://play.google.com/store/apps/details?id=com.guffyapps.mtzeditor",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.guffyapps.mtzeditor",
-  "force": true,
+  "force": false,
   "minSupportedVersionCode": 1,
-  "title": "MTZ Editor v2.1.12",
-  "changelog": "- Fix XML Editor Crash - improve storage permission - Imorove performence"
+  "title": "MTZ Editor v2.1.14",
+  "changelog": "- New Xiaomi MIUI/HyperOS Project Creator & Project Folder Import\n- Integrated Guffy Translate Engine offline model download dialog for inline XML translate\n- Added Storage Access Required prompt & quick Settings recovery\n- Added color picker, inline color highlighting & improved file explorer navigation"
 }
-
