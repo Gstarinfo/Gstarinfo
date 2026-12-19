@@ -6,5 +6,5 @@
   "force": false,
   "minSupportedVersionCode": 1,
   "title": "MTZ Editor v2.1.14",
-  "changelog": "- New Xiaomi MIUI/HyperOS Project Creator & Project Folder Import\n- Integrated Guffy Translate Engine offline model download dialog for inline XML translate\n- Added Storage Access Required prompt & quick Settings recovery\n- Added color picker, inline color highlighting & improved file explorer navigation"
+  "changelog": "-add shared color picker/n Added inline color highlighting/n -fixed back navigation/n -Redesigned file explorer header"
 }
