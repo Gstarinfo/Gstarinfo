@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Safety &amp; Deletion — Guffy Photo</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #7c3aed;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0a14;
+        --card: #131122;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #272342;
+        --accent: #a78bfa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .nav { margin-bottom: 1rem; font-size: 0.9rem; }
+    .nav a { color: var(--accent); text-decoration: none; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.25rem;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+    }
+    h1 { margin-top: 0; font-size: 1.9rem; }
+    h2 { margin-top: 1.75rem; font-size: 1.2rem; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+      background: rgba(148, 163, 184, 0.15);
+      color: var(--text);
+    }
+    a { color: var(--accent); }
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="nav"><a href="index.html">&larr; Back to Guffy Photo Legal Hub</a></div>
+    <article class="card">
+      <h1>Data Safety &amp; Deletion</h1>
+      <div class="meta">
+        <strong>App:</strong> Guffy Photo (<code>com.guffy.photo</code>)<br />
+        <strong>Developer:</strong> Guffy Apps<br />
+        <strong>Published By:</strong> aby.dev<br />
+        <strong>Effective Date:</strong> January 1, 2027
+      </div>
+
+      <p>
+        Guffy Photo does <strong>not</strong> create user accounts and does <strong>not</strong> store your personal
+        information, photos, or projects on Guffy Apps servers. Because all data is stored strictly on your device,
+        you have immediate and complete control over deleting it.
+      </p>
+
+      <h2>1. Delete Specific Items Inside the App</h2>
+      <ul>
+        <li>
+          <strong>Recent Projects &amp; Recovery Snapshots:</strong> Open <strong>Settings</strong> inside Guffy Photo
+          and tap <strong>Clear</strong> next to project snapshots, or open the <code>&#8942;</code> menu on any
+          item under <em>Continue Editing</em> on the Dashboard and select <strong>Remove</strong>.
+        </li>
+        <li>
+          <strong>Downloaded AI &amp; Translation Models:</strong> Open <strong>Settings</strong> and tap
+          <strong>Clear All</strong> under the AI models section to remove cached MobileSAM, MediaPipe, and ML Kit
+          language pack files.
+        </li>
+        <li>
+          <strong>MCP Logs, Tokens &amp; Paired Clients:</strong> In the MCP Agent Server section of
+          <strong>Settings</strong>, you can stop the server, rotate the bearer token, deny/remove paired clients,
+          and clear local MCP usage logs.
+        </li>
+      </ul>
+
+      <h2>2. Delete All App Data at Once</h2>
+      <ol>
+        <li>Open Android <strong>Settings &rarr; Apps &rarr; Guffy Photo</strong>.</li>
+        <li>Tap <strong>Storage &amp; cache</strong>.</li>
+        <li>Tap <strong>Clear storage</strong> (or <strong>Clear data</strong>) to permanently erase all app
+          preferences, cached AI models, MCP tokens/logs, and internal <code>.guffy</code> snapshots.</li>
+        <li>Alternatively, uninstalling Guffy Photo removes all private app data from your device.</li>
+      </ol>
+
+      <h2>3. Exported Files on Your Device</h2>
+      <p>
+        Files you manually exported (PNG, JPG, WebP, SVG, PSD, ZIP, or <code>.guffy</code> copies) remain in the
+        folders you chose (for example, <code>Documents/GuffyPhoto</code> or <code>Pictures</code>) so you do not
+        lose your work when updating or uninstalling the app. You can delete them at any time using your device's
+        Files or Gallery app.
+      </p>
+
+      <h2>4. Support &amp; Deletion Inquiries</h2>
+      <p>
+        Because we hold no server-side accounts or personal data, no email request is required to delete your data.
+        If you have any questions or need assistance, please contact us at
+        <a href="mailto:support@mobilover.in">support@mobilover.in</a> or
+        <a href="mailto:support@mobilelover.in">support@mobilelover.in</a>.
+      </p>
+    </article>
+  </main>
+</body>
+</html>

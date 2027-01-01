@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — Guffy Photo</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #7c3aed;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0a14;
+        --card: #131122;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #272342;
+        --accent: #a78bfa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .nav { margin-bottom: 1rem; font-size: 0.9rem; }
+    .nav a { color: var(--accent); text-decoration: none; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.25rem;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+    }
+    h1 { margin-top: 0; font-size: 1.9rem; }
+    h2 { margin-top: 1.75rem; font-size: 1.2rem; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+      background: rgba(148, 163, 184, 0.15);
+      color: var(--text);
+    }
+    a { color: var(--accent); }
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="nav"><a href="index.html">&larr; Back to Guffy Photo Legal Hub</a></div>
+    <article class="card">
+      <h1>Terms of Service</h1>
+      <div class="meta">
+        <strong>App:</strong> Guffy Photo (<code>com.guffy.photo</code>)<br />
+        <strong>Developer:</strong> Guffy Apps<br />
+        <strong>Published By:</strong> aby.dev<br />
+        <strong>Effective Date:</strong> January 1, 2027
+      </div>
+
+      <h2>1. Acceptance of Terms</h2>
+      <p>
+        By downloading, installing, or using <strong>Guffy Photo</strong>, you agree to these Terms of Service.
+        If you do not agree, please uninstall and discontinue use of the application.
+      </p>
+
+      <h2>2. Permitted Use &amp; Ownership of Your Work</h2>
+      <p>
+        You may use Guffy Photo for personal or commercial creative projects, including editing images, designing
+        layered graphics, building collages, and exporting PNG, JPG, SVG, PSD, or <code>.guffy</code> files.
+        <strong>You retain full ownership of all artwork, designs, and content you create or export.</strong>
+        You agree not to use the app for unlawful purposes or to infringe third-party rights.
+      </p>
+
+      <h2>3. User-Supplied Files, Fonts &amp; Third-Party Assets</h2>
+      <p>
+        You are solely responsible for any photos, SVG files, PSD files, custom fonts, <code>.cube</code> LUTs, or
+        other media you import into Guffy Photo, including ensuring you have the necessary licenses and permissions to
+        edit and distribute them.
+      </p>
+
+      <h2>4. Optional AI Models &amp; Local MCP Automation</h2>
+      <ul>
+        <li>
+          <strong>AI Cutout &amp; Translation Models:</strong> Optional model files are downloaded from third-party
+          providers (Hugging Face and Google) for on-device inference and are subject to their respective model
+          licenses and availability.
+        </li>
+        <li>
+          <strong>MCP Agent Server:</strong> If you enable the local or LAN MCP server, you are solely responsible
+          for securing your network, managing your bearer token, approving trusted clients, and reviewing actions
+          performed by external AI agents connected to your device.
+        </li>
+      </ul>
+
+      <h2>5. File Format Compatibility</h2>
+      <p>
+        While Guffy Photo strives for broad compatibility when importing and exporting industry formats such as PSD,
+        SVG, PNG, JPG, and WebP, certain proprietary or advanced features from external software (such as Adobe
+        Photoshop adjustment layers or smart objects) may be flattened, approximated, or unsupported. Always keep
+        backups of original files.
+      </p>
+
+      <h2>6. Open Source Components &amp; Trademarks</h2>
+      <p>Guffy Photo uses the following open-source libraries:</p>
+      <ul>
+        <li>OpenCV 4.14 — Apache 2.0 License</li>
+        <li>MobileSAM ViT — Apache 2.0 License</li>
+        <li>Google ML Kit — Apache 2.0 License</li>
+        <li>Google MediaPipe Tasks Vision — Apache 2.0 License</li>
+        <li>BlurView — Apache 2.0 License</li>
+        <li>ONNX Runtime Android — MIT License</li>
+        <li>AndroidSVG — Apache 2.0 License</li>
+      </ul>
+      <p>
+        <strong>Adobe</strong> and <strong>Photoshop</strong> are trademarks of Adobe Inc. <strong>Google</strong>,
+        <strong>Android</strong>, <strong>ML Kit</strong>, and <strong>MediaPipe</strong> are trademarks of Google LLC.
+        Guffy Photo is an independent application developed by Guffy Apps and published by aby.dev, and is not
+        affiliated with, endorsed by, or sponsored by Adobe Inc. or Google LLC.
+      </p>
+
+      <h2>7. Disclaimer of Warranties</h2>
+      <p>
+        Guffy Photo is provided on an <strong>&ldquo;AS IS&rdquo;</strong> and <strong>&ldquo;AS AVAILABLE&rdquo;</strong>
+        basis without warranties of any kind, express or implied, including merchantability, fitness for a particular
+        purpose, or uninterrupted operation across all Android devices and OS updates.
+      </p>
+
+      <h2>8. Limitation of Liability</h2>
+      <p>
+        To the maximum extent permitted by law, Guffy Apps and aby.dev shall not be liable for any indirect,
+        incidental, special, or consequential damages, including loss of project files or exported assets, arising
+        from your use of or inability to use Guffy Photo.
+      </p>
+
+      <h2>9. Changes to Terms</h2>
+      <p>
+        We may revise these Terms of Service from time to time. Continued use of Guffy Photo after updates are posted
+        constitutes acceptance of the revised terms.
+      </p>
+
+      <h2>10. Contact</h2>
+      <p>
+        For questions about these Terms, please contact
+        <a href="mailto:support@mobilover.in">support@mobilover.in</a> or
+        <a href="mailto:support@mobilelover.in">support@mobilelover.in</a>.
+      </p>
+    </article>
+  </main>
+</body>
+</html>
