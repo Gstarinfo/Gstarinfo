@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Guffy Photo</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #7c3aed;
+      --accent-soft: rgba(124, 58, 237, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0a14;
+        --card: #131122;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #272342;
+        --accent: #a78bfa;
+        --accent-soft: rgba(167, 139, 250, 0.12);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .nav { margin-bottom: 1rem; font-size: 0.9rem; }
+    .nav a { color: var(--accent); text-decoration: none; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.25rem;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+    }
+    h1 { margin-top: 0; font-size: 1.9rem; }
+    h2 { margin-top: 1.85rem; font-size: 1.2rem; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+      background: rgba(148, 163, 184, 0.15);
+      color: var(--text);
+    }
+    a { color: var(--accent); }
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .callout {
+      padding: 0.95rem 1.15rem;
+      border-left: 3px solid var(--accent);
+      background: var(--accent-soft);
+      border-radius: 8px;
+      margin: 1rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.65rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      vertical-align: top;
+    }
+    th { color: var(--text); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="nav"><a href="index.html">&larr; Back to Guffy Photo Legal Hub</a></div>
+    <article class="card">
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        <strong>App:</strong> Guffy Photo (<code>com.guffy.photo</code>)<br />
+        <strong>Developer:</strong> Guffy Apps<br />
+        <strong>Published By:</strong> aby.dev<br />
+        <strong>Effective Date:</strong> January 1, 2027
+      </div>
+
+      <p>
+        Guffy Apps (published by aby.dev) built <strong>Guffy Photo</strong> as an on-device layered photo editor,
+        collage maker, SVG vector studio, and PSD workspace. Protecting your privacy and keeping your creative work
+        under your control is central to the design of Guffy Photo.
+      </p>
+
+      <div class="callout">
+        <strong>Short Summary:</strong> Guffy Photo does <strong>not</strong> require user accounts, does
+        <strong>not</strong> contain advertising or third-party analytics SDKs, and does <strong>not</strong> upload
+        your photos, layers, PSD files, SVGs, or projects to Guffy Apps servers.
+      </div>
+
+      <h2>1. Data Collection &amp; Developer Servers</h2>
+      <p>
+        Guffy Apps does <strong>not</strong> operate cloud servers that collect, store, or process your personal
+        information, photos, or creative projects. We do not collect names, email addresses, location data, contact
+        lists, advertising IDs, or usage telemetry.
+      </p>
+
+      <h2>2. On-Device Image &amp; Project Processing</h2>
+      <ul>
+        <li>
+          <strong>Photos, SVGs, PSDs &amp; Collages:</strong> All image editing, layer compositing, blur/glass
+          effects, collage layouts, OCR text recognition, background removal/cutouts, and exports (PNG, JPG, WebP,
+          SVG, PSD, ZIP, and <code>.guffy</code>) happen locally on your device.
+        </li>
+        <li>
+          <strong>Local Project Snapshots &amp; Preferences:</strong> Recent project references, debounced
+          <code>.guffy</code> recovery snapshots, and app settings are stored inside the app's private storage
+          (<code>SharedPreferences</code> and app-private files). You can clear snapshots and caches from
+          <strong>Settings</strong> inside the app or from Android App Info.
+        </li>
+        <li>
+          <strong>Exported Files:</strong> When you export an image, asset archive, or project file, it is saved only
+          to the folder or destination you explicitly choose via the Android system file picker.
+        </li>
+      </ul>
+
+      <h2>3. Network Usage (Optional Features Only)</h2>
+      <p>
+        Guffy Photo works offline for core photo editing. Internet access is used only when you explicitly enable or
+        trigger one of the following optional features:
+      </p>
+      <ul>
+        <li>
+          <strong>Optional AI Cutout Models:</strong> If you choose to download on-device segmentation models in
+          Settings / AI Cutout, the app downloads model files directly to your device from:
+          <ul>
+            <li>Hugging Face (<code>huggingface.co</code>) for MobileSAM ONNX encoder/decoder models.</li>
+            <li>Google Cloud Storage (<code>storage.googleapis.com</code>) for Google MediaPipe Interactive Segmenter models.</li>
+          </ul>
+          Your images are never uploaded to Hugging Face or Google during segmentation; inference runs locally on your device.
+        </li>
+        <li>
+          <strong>Optional ML Kit Translation Language Packs:</strong> Text recognition (OCR) runs locally on your
+          device. If you use text translation, Google ML Kit may download the requested offline translation language
+          pack from Google servers. See Google's privacy policy at
+          <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.
+        </li>
+        <li>
+          <strong>Optional Local / LAN MCP Agent Server:</strong> Guffy Photo includes a user-disabled-by-default
+          Model Context Protocol (MCP) server for automation with AI tools you choose. By default it binds strictly
+          to loopback (<code>127.0.0.1</code>) on your device and requires a bearer token. If you manually enable
+          <em>Allow LAN (Wi-Fi)</em>, devices on your local network with your token and approval can communicate with
+          the server. You remain in control of starting/stopping the server, rotating the token, approving or blocking
+          clients, and reviewing local MCP usage logs. No MCP traffic is routed through Guffy Apps servers.
+        </li>
+      </ul>
+
+      <h2>4. Permissions We Request &amp; Why</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>READ_MEDIA_IMAGES</code> / <code>READ_EXTERNAL_STORAGE</code> (API &le; 32)</td>
+            <td>Load photos and artwork you select for editing or collages.</td>
+          </tr>
+          <tr>
+            <td><code>WRITE_EXTERNAL_STORAGE</code> (API &le; 29)</td>
+            <td>Save exported images and project files on older Android versions.</td>
+          </tr>
+          <tr>
+            <td><code>INTERNET</code></td>
+            <td>Download optional AI cutout/translation models you request, and run the optional local MCP server.</td>
+          </tr>
+          <tr>
+            <td><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_DATA_SYNC</code></td>
+            <td>Keep the optional MCP server running reliably in the background only while you turn it on.</td>
+          </tr>
+          <tr>
+            <td><code>POST_NOTIFICATIONS</code></td>
+            <td>Display the persistent status notification when the optional MCP server is active.</td>
+          </tr>
+          <tr>
+            <td><code>SYSTEM_ALERT_WINDOW</code></td>
+            <td>Optional; requested only if you turn on the Floating Live Preview window for MCP editing.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5. Android Backup</h2>
+      <p>
+        Guffy Photo enables standard Android app backup (<code>allowBackup="true"</code>) for app settings in
+        accordance with your device's Android Backup configuration and Google account settings. You can control or
+        disable device backups in Android Settings.
+      </p>
+
+      <h2>6. Data Retention &amp; Deletion</h2>
+      <p>
+        Because all creative data and logs reside locally on your device, you can delete them at any time. See our
+        <a href="data-deletion.html">Data Safety &amp; Deletion page</a> for step-by-step instructions.
+      </p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>
+        Guffy Photo does not knowingly collect personal information from anyone, including children under the age of
+        13 (or the applicable minimum age in your jurisdiction).
+      </p>
+
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy periodically as new features are introduced. Updates will be posted on this
+        page with a revised effective date.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have questions about this Privacy Policy or how Guffy Photo handles data, please email us at
+        <a href="mailto:support@mobilover.in">support@mobilover.in</a> or
+        <a href="mailto:support@mobilelover.in">support@mobilelover.in</a>.
+      </p>
+    </article>
+  </main>
+</body>
+</html>
