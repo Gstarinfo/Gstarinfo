@@ -1,0 +1,10 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://play.google.com/store/apps/details?id=com.guffy.photo",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.guffy.photo",
+  "force": false,
+  "minSupportedVersionCode": 1,
+  "title": "Guffy Photo v1.0",
+  "changelog": "- Initial Play Store release\n- Layered photo editor with SVG, PSD & .guffy support\n- Collage Studio (1-9 photos)\n- On-device AI Cutout & OCR/Translation\n- Optional local/LAN MCP Agent Server"
+}
